@@ -5,19 +5,19 @@ from html import escape
 
 
 WEEKS = 26
-DAY_COLORS = ("#342620", "#754638", "#b66a52", "#e68864", "#ffc2a9")
+DAY_COLORS = ("#27364b", "#305991", "#477ec2", "#75abed", "#c8e1ff")
 LANGUAGE_COLORS = {
-    "Python": "#ff9c72",
-    "JavaScript": "#f6cc9b",
-    "TypeScript": "#9eb4ef",
-    "CSS": "#c2a7e7",
-    "HTML": "#efadb2",
-    "Java": "#bfb9cd",
+    "Python": "#75b7ff",
+    "JavaScript": "#a8a7ed",
+    "TypeScript": "#8dd0ee",
+    "CSS": "#c5a9eb",
+    "HTML": "#bfcce3",
+    "Java": "#6e93c9",
 }
-TEXT = "#fbf0e6"
-MUTED = "#d6b6a9"
-HIGHLIGHT = "#ff9c72"
-SECONDARY = "#b096ae"
+TEXT = "#eff5ff"
+MUTED = "#bacce6"
+HIGHLIGHT = "#75b7ff"
+SECONDARY = "#8e9fca"
 
 
 def calendar_weeks(latest):
@@ -45,7 +45,7 @@ def rect(x, y, width, height, fill, radius=0, stroke="none"):
 
 def stat_card(total, repository_count, current_streak, longest_streak):
     parts = [
-        '<path d="M251 21v80M500 21v80M749 21v80M26 122h948" stroke="#5c443d"/>',
+        '<path d="M251 21v80M500 21v80M749 21v80M26 122h948" stroke="#344a68"/>',
     ]
     items = (
         (f"{total:,}", "Past-year contributions", HIGHLIGHT),
@@ -62,7 +62,7 @@ def stat_card(total, repository_count, current_streak, longest_streak):
 
 def language_card(languages):
     parts = [
-        '<path d="M26 426h948" stroke="#5c443d"/>',
+        '<path d="M26 426h948" stroke="#344a68"/>',
         label("Languages", 26, 465, 28, TEXT, 730),
         label("By primary language across public projects", 974, 465, 17, MUTED, 550, "end"),
     ]
@@ -126,7 +126,7 @@ def render_metrics(*, total, repository_count, current_streak, longest_streak, d
         f'{current_streak:,}-day current streak, and {longest_streak:,}-day longest streak. '
         'Includes a primary language breakdown and a 26-week contribution heatmap.</desc>',
         '<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">',
-        rect(0.5, 0.5, 999, 553, "#191716", stroke="#5c443d"),
+        rect(0.5, 0.5, 999, 553, "#101827", stroke="#344a68"),
         *stat_card(total, repository_count, current_streak, longest_streak),
         *calendar_card(days, latest),
         *language_card(languages),
