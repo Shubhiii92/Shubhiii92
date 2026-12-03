@@ -4,6 +4,7 @@ from collections import Counter
 from datetime import date, timedelta
 from html.parser import HTMLParser
 import json
+import os
 from pathlib import Path
 import re
 from urllib.request import Request, urlopen
@@ -64,9 +65,12 @@ class Contributions(HTMLParser):
         return int(total[1].replace(",", "")), latest, longest, current
 
 
-def fetch(url, accept):
+def fetch(url, accept, *, token=None):
     headers = {"Accept": accept, "User-Agent": f"{PROFILE}-profile-readme"}
-    with urlopen(Request(url, headers=headers), timeout=20) as response:
+    request = Request(url, headers=headers)
+    if token:
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
+    with urlopen(request, timeout=20) as response:
         return response.read().decode("utf-8")
 
 
@@ -74,9 +78,10 @@ def repository_languages():
     page = 1
     projects = 0
     languages = Counter()
+    token = os.environ.get("PROFILE_API_TOKEN")
     while True:
         url = f"https://api.github.com/users/{PROFILE}/repos?type=owner&per_page=100&page={page}"
-        repos = json.loads(fetch(url, "application/vnd.github+json"))
+        repos = json.loads(fetch(url, "application/vnd.github+json", token=token))
         for repo in repos:
             if repo["private"] or repo["name"].casefold() == PROFILE.casefold():
                 continue
