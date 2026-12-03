@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="107" viewBox="0 0 1000 107" role="img" aria-labelledby="title">
+  <title id="title">TypeScript, JavaScript, React, HTML and CSS, Python, Webots, and Java</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="620">
+    <g transform="translate(0 0)">
+      <rect x=".5" y=".5" width="237" height="45" rx="11" fill="#13263e" stroke="#365981"/>
+      <circle cx="24" cy="23" r="5" fill="#76b6ff"/>
+      <text x="42" y="31" fill="#b5d7ff">TypeScript</text>
+    </g>
+    <g transform="translate(254 0)">
+      <rect x=".5" y=".5" width="237" height="45" rx="11" fill="#342b18" stroke="#72602e"/>
+      <circle cx="24" cy="23" r="5" fill="#f7cf62"/>
+      <text x="42" y="31" fill="#ffe09b">JavaScript</text>
+    </g>
+    <g transform="translate(508 0)">
+      <rect x=".5" y=".5" width="237" height="45" rx="11" fill="#112c35" stroke="#39606d"/>
+      <circle cx="24" cy="23" r="5" fill="#73d4e8"/>
+      <text x="42" y="31" fill="#a5e8f6">React</text>
+    </g>
+    <g transform="translate(762 0)">
+      <rect x=".5" y=".5" width="237" height="45" rx="11" fill="#382232" stroke="#74516c"/>
+      <circle cx="24" cy="23" r="5" fill="#eb9cbe"/>
+      <text x="42" y="31" fill="#ffc8de">HTML &amp; CSS</text>
+    </g>
+    <g transform="translate(127 61)">
+      <rect x=".5" y=".5" width="237" height="45" rx="11" fill="#17302c" stroke="#3a6658"/>
+      <circle cx="24" cy="23" r="5" fill="#79d8b6"/>
+      <text x="42" y="31" fill="#b0efd5">Python</text>
+    </g>
+    <g transform="translate(381 61)">
+      <rect x=".5" y=".5" width="237" height="45" rx="11" fill="#272440" stroke="#554d84"/>
+      <circle cx="24" cy="23" r="5" fill="#b8a7fb"/>
+      <text x="42" y="31" fill="#e2d8ff">Webots</text>
+    </g>
+    <g transform="translate(635 61)">
+      <rect x=".5" y=".5" width="237" height="45" rx="11" fill="#382620" stroke="#795345"/>
+      <circle cx="24" cy="23" r="5" fill="#fbb69f"/>
+      <text x="42" y="31" fill="#ffd0be">Java</text>
+    </g>
+  </g>
+</svg>

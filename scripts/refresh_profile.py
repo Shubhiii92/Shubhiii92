@@ -8,13 +8,15 @@ from pathlib import Path
 import re
 from urllib.request import Request, urlopen
 
+from render_metrics import WEEKS, calendar_weeks, render_metrics, top_languages
+
 
 PROFILE = "Shubhiii92"
 README = Path(__file__).resolve().parents[1] / "README.md"
+METRICS = README.parent / "assets" / "github-metrics.svg"
 START = "<!-- github-activity:start -->"
 END = "<!-- github-activity:end -->"
 ACTIVITY_LEVELS = "·░▒▓█"
-WEEKS = 16
 
 
 class Contributions(HTMLParser):
@@ -52,11 +54,14 @@ class Contributions(HTMLParser):
         if len(self.days) != (latest - first).days + 1:
             raise ValueError("GitHub returned an incomplete contribution calendar")
 
-        streak = longest = 0
+        streak = longest = current = 0
+        yesterday = latest - timedelta(days=1)
         for day in sorted(self.days):
             streak = streak + 1 if self.days[day] else 0
             longest = max(longest, streak)
-        return int(total[1].replace(",", "")), latest, longest
+            if day >= yesterday:
+                current = max(current, streak)
+        return int(total[1].replace(",", "")), latest, longest, current
 
 
 def fetch(url, accept):
@@ -84,9 +89,7 @@ def repository_languages():
 
 
 def calendar_rows(days, latest):
-    sunday = latest - timedelta(days=(latest.weekday() + 1) % 7)
-    start = sunday - timedelta(weeks=WEEKS - 1)
-    weeks = [start + timedelta(weeks=week) for week in range(WEEKS)]
+    weeks = calendar_weeks(latest)
     labels = [" "] * (WEEKS * 2 + 1)
     previous_month = None
     for index, week in enumerate(weeks):
@@ -108,7 +111,7 @@ def language_rows(languages):
         return "No primary languages reported yet."
     total = languages.total()
     rows = []
-    for language, count in sorted(languages.items(), key=lambda item: (-item[1], item[0]))[:6]:
+    for language, count in top_languages(languages):
         filled = max(1, round(count * 12 / total))
         bar = "█" * filled + "░" * (12 - filled)
         rows.append(f"{language:12}  {bar}  {count:2} / {total}")
@@ -123,13 +126,16 @@ def main():
         raise ValueError("Expected one activity section in README.md")
 
     contributions = Contributions(fetch(f"https://github.com/users/{PROFILE}/contributions", "text/html"))
-    total, latest, longest = contributions.statistics()
+    total, latest, longest, current = contributions.statistics()
     projects, languages = repository_languages()
     snapshot_date = f"{latest:%b} {latest.day}, {latest.year}"
-    streak_unit = "day" if longest == 1 else "days"
+    longest_unit = "day" if longest == 1 else "days"
+    current_unit = "day" if current == 1 else "days"
 
     activity = f"""
-**{total:,}** contributions in the last year · **{projects:,}** public project repositories · **{longest:,} {streak_unit}** longest contribution streak shown
+**{total:,}** contributions in the last year · **{projects:,}** public project repositories
+
+**Current streak** {current:,} {current_unit} · **Longest streak shown** {longest:,} {longest_unit}
 
 ### Contribution calendar
 
@@ -149,8 +155,16 @@ Counts use GitHub’s primary language for each public repository with a detecte
 """
 
     updated = f"{before}{START}\n{activity}\n{END}{after}"
+    svg = render_metrics(
+        total=total, repository_count=projects, current_streak=current,
+        longest_streak=longest, days=contributions.days, latest=latest, languages=languages,
+    )
+    metrics_changed = not METRICS.exists() or METRICS.read_text(encoding="utf-8") != svg
     if updated != readme:
         README.write_text(updated, encoding="utf-8")
+    if metrics_changed:
+        METRICS.write_text(svg, encoding="utf-8")
+    if updated != readme or metrics_changed:
         print(f"Updated activity through {snapshot_date}.")
     else:
         print("Activity is up to date.")
