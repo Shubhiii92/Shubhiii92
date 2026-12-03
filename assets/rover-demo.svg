@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="145" viewBox="0 0 1000 145" role="img" aria-labelledby="title">
+  <title id="title">Rough-Terrain Inspection Rover. Drive it in your browser.</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 22V0H22" stroke="#9dbd48" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="145" fill="#d9fa67"/>
+  <rect x="707" width="293" height="145" fill="url(#grid)" opacity=".45"/>
+  <path d="M707 20v105" stroke="#a2c03d"/>
+  <g transform="translate(742 19)" fill="#d9fa67" stroke="#252e18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 110h214" opacity=".3"/>
+    <path d="M9 57h26l11-13h111l29 15h16v21h-14M27 80H10z"/>
+    <path d="M50 57h110M59 72h86M111 44V17"/>
+    <rect x="97" y="5" width="30" height="13" rx="2"/>
+    <path d="M106 11h1m10 0h1"/>
+    <circle cx="47" cy="84" r="22"/>
+    <circle cx="162" cy="84" r="22"/>
+    <circle cx="47" cy="84" r="9"/>
+    <circle cx="162" cy="84" r="9"/>
+  </g>
+  <g fill="#202717" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="33" y="64" font-size="41" font-weight="820" letter-spacing="-1.2">Rough-Terrain Inspection Rover</text>
+    <text x="35" y="109" font-size="25" font-weight="680">Drive it in your browser ↗</text>
+  </g>
+</svg>

@@ -13,7 +13,7 @@ from render_metrics import WEEKS, calendar_weeks, render_metrics, top_languages
 
 PROFILE = "Shubhiii92"
 README = Path(__file__).resolve().parents[1] / "README.md"
-METRICS = README.parent / "assets" / "github-metrics.svg"
+METRICS = README.parent / "assets" / "github-activity.svg"
 START = "<!-- github-activity:start -->"
 END = "<!-- github-activity:end -->"
 ACTIVITY_LEVELS = "·░▒▓█"

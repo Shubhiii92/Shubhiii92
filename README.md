@@ -1,16 +1,30 @@
-![Shubham Patel · Web development and robotics simulation](assets/profile-header.svg)
+![Shubham Patel · Web apps and robotics simulation · Terrain sampled from the rover simulation](assets/terrain-header.svg)
 
-I build web apps and experiment with simulation. My projects range from a dashboard for an e-waste management course to a browser-based rover you can drive over rough terrain.
+I build simulations and web tools you can try right from your browser.
 
-[Featured projects](#featured-projects) · [Browse repositories](https://github.com/Shubhiii92?tab=repositories)
+[Featured projects](#featured-projects) · [GitHub activity](#github-activity) · [All repositories](https://github.com/Shubhiii92?tab=repositories)
+
+## Featured projects
+
+[![Rough-Terrain Inspection Rover · Drive it in your browser](assets/rover-demo.svg)](https://shubhiii92.github.io/rough-terrain-inspection-rover/)
+
+Drive a four-wheel rover through seven terrain scenarios. Switch between manual and autonomous control and watch live telemetry as it moves. [Source and Webots project](https://github.com/Shubhiii92/rough-terrain-inspection-rover)
+
+**E-Cycle Hub**  
+A dashboard and course portfolio for e-waste management and the circular economy.  
+[Live dashboard](https://shubhiii92.github.io/dashboard_ews/) · [Source](https://github.com/Shubhiii92/dashboard_ews)
+
+**Shubham’s Clipping**  
+A Clips Kitty-based tool for turning gaming and livestream highlights into short videos. Try the format controls and download a sample in the browser preview.  
+[Live preview](https://shubhiii92.github.io/shubhams-clipping/) · [Source](https://github.com/Shubhiii92/shubhams-clipping)
 
 ## Tech stack
 
-![TypeScript, JavaScript, React, HTML and CSS, Python, Webots, and Java](assets/tech-stack.svg)
+<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>Python</kbd> <kbd>Webots</kbd> <kbd>Java</kbd>
 
 ## GitHub activity
 
-![GitHub activity dashboard showing contribution totals, streaks, languages, and a six-month heatmap](assets/github-metrics.svg)
+![Public GitHub contributions, streaks, 26-week heatmap, and language breakdown](assets/github-activity.svg)
 
 <details>
 <summary>View activity and language stats as text</summary>
@@ -53,18 +67,4 @@ Counts use GitHub’s primary language for each public repository with a detecte
 
 </details>
 
-[View the full contribution history on GitHub](https://github.com/Shubhiii92#js-contribution-activity-description)
-
-## Featured projects
-
-**Rough-Terrain Inspection Rover**  
-A four-wheel rover simulation with live telemetry, manual controls, and obstacle avoidance. Try it in the browser or run the Webots project locally.  
-[Try the rover](https://shubhiii92.github.io/rough-terrain-inspection-rover/) · [Source](https://github.com/Shubhiii92/rough-terrain-inspection-rover)
-
-**E-Cycle Hub**  
-A course portfolio and evaluator dashboard for e-waste management and the circular economy.  
-[Open the dashboard](https://shubhiii92.github.io/dashboard_ews/) · [Source](https://github.com/Shubhiii92/dashboard_ews)
-
-**Shubham’s Clipping**  
-A Clips Kitty-based tool for turning gaming and livestream highlights into short-form videos. The browser preview lets you try the format controls and download a sample.  
-[Try the preview](https://shubhiii92.github.io/shubhams-clipping/) · [Source](https://github.com/Shubhiii92/shubhams-clipping)
+[Full contribution history](https://github.com/Shubhiii92#js-contribution-activity-description)
