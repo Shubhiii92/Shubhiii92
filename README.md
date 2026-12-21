@@ -38,17 +38,17 @@ A Clips Kitty-based tool for turning gaming and livestream highlights into short
 ### Contribution calendar
 
 ```text
-    JuJul     Aug       Sep     Oct       Nov     Dec
-Sun · · · · · · · · · · · · · · · · · · · █ · · · · · ·
-Mon · · · · · · · · · ░ · · · · ▒ · · · · · · · · · · ·
-Tue · · · · · ▒ · ░ · · · · · · · · · · · · · · ░ · ·
-Wed · · · · · · ░ ▒ · · · · · · · · ▓ · · · · · ▓ · ·
-Thu · · · · · ░ · ▓ · ░ ▒ · · · · · · · · · · · · ▓ ·
-Fri · · · · · · ░ · · · · · · · · · · ▒ · · · · · · ·
-Sat · · · · · · · · · · · · · · · · · · · · · · ░ · ·
+    Jul     Aug       Sep     Oct       Nov     Dec
+Sun · · · · · · · · · · · · · · · · · · █ · · · · · · ·
+Mon · · · · · · · · ░ · · · · ▒ · · · · · · · · · · · ·
+Tue · · · · ▒ · ░ · · · · · · · · · · · · · · ░ · · ·
+Wed · · · · · ░ ▒ · · · · · · · · ▓ · · · · · ▓ · · ·
+Thu · · · · ░ · ▓ · ░ ▒ · · · · · · · · · · · · ▓ · ·
+Fri · · · · · ░ · · · · · · · · · · ▒ · · · · · · · ·
+Sat · · · · · · · · · · · · · · · · · · · · · ░ · · ·
 ```
 
-Last 26 weeks through Dec 14, 2026. Each cell is one day. Less `· ░ ▒ ▓ █` more.
+Last 26 weeks through Dec 21, 2026. Each cell is one day. Less `· ░ ▒ ▓ █` more.
 
 ### Languages by repository
 
