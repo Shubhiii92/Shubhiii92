@@ -31,24 +31,24 @@ A Clips Kitty-based tool for turning gaming and livestream highlights into short
 
 <!-- github-activity:start -->
 
-**72** contributions in the last year · **13** public project repositories
+**79** contributions in the last year · **15** public project repositories
 
 **Current streak** 0 days · **Longest streak shown** 3 days
 
 ### Contribution calendar
 
 ```text
-    Jul     Aug       Sep     Oct       Nov     Dec
-Sun · · · · · · · · · · · · · · · · · · █ · · · · · · ·
-Mon · · · · · · · · ░ · · · · ▒ · · · · · · · · · · · ·
-Tue · · · · ▒ · ░ · · · · · · · · · · · · · · ░ · · ·
-Wed · · · · · ░ ▒ · · · · · · · · ▓ · · · · · ▓ · · ·
-Thu · · · · ░ · ▓ · ░ ▒ · · · · · · · · · · · · ▓ · ·
-Fri · · · · · ░ · · · · · · · · · · ▒ · · · · · · · ·
-Sat · · · · · · · · · · · · · · · · · · · · · ░ · · ·
+    Jul   Aug       Sep     Oct       Nov     Dec
+Sun · · · · · · · · · · · · · · · · · █ · · · · · · · ·
+Mon · · · · · · · ░ · · · · ▒ · · · · · · · · · · · · ·
+Tue · · · ▒ · ░ · · · · · · · · · · · · · · ░ · · · ·
+Wed · · · · ░ ▒ · · · · · · · · ▓ · · · · · ▓ · · · ·
+Thu · · · ░ · ▓ · ░ ▒ · · · · · · · · · · · · ▓ · · ░
+Fri · · · · ░ · · · · · · · · · · ▒ · · · · · · · · ▒
+Sat · · · · · · · · · · · · · · · · · · · · ░ · · · ·
 ```
 
-Last 26 weeks through Dec 21, 2026. Each cell is one day. Less `· ░ ▒ ▓ █` more.
+Last 26 weeks through Dec 28, 2026. Each cell is one day. Less `· ░ ▒ ▓ █` more.
 
 ### Languages by repository
 
